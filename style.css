@@ -418,11 +418,10 @@ a:hover {
 .stats-section {
     position: relative;
     padding: 6rem 0;
-    /* Placeholder background image */
-    background-image: url('https://i.imgur.com/k2v0A0l.jpg');
+
     background-size: cover;
     background-position: center;
-    background-attachment: fixed; /* Simple parallax */
+    background-attachment: fixed; 
     color: var(--color-ivory);
 }
 
@@ -694,7 +693,6 @@ a:hover {
     padding: 6rem 0;
     position: relative;
     text-align: center;
-    background-image: url('https://i.imgur.com/k2v0A0l.jpg'); /* Re-using stats bg */
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
